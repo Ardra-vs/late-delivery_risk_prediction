@@ -1,0 +1,24 @@
+{
+  "features": [
+    "Days for shipment (scheduled)",
+    "Shipping Mode",
+    "order date (DateOrders)_hour"
+  ],
+  "mappings": {
+    "Shipping Mode": {
+      "First Class": 0,
+      "Same Day": 1,
+      "Second Class": 2,
+      "Standard Class": 3
+    }
+  },
+  "numeric_specs": {
+    "order date (DateOrders)_hour": {
+      "min": 0,
+      "max": 23,
+      "default": 11
+    }
+  },
+  "threshold": 0.399671733379364,
+  "test_auc": 0.7679561576009627
+}

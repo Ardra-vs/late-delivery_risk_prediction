@@ -1,0 +1,6 @@
+streamlit
+pandas
+pymysql
+xgboost
+scikit-learn
+cryptography
